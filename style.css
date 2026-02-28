@@ -1,0 +1,150 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #0f0f0f;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    background: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    box-shadow: 0 0 15px rgba(128, 0, 128, 0.5);
+    position: sticky;
+    top: 0;
+}
+
+nav h2 {
+    color: #bb86fc;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #e0e0e0;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #bb86fc;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #000000, #1a001f);
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: #bb86fc;
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size: 1.2rem;
+    color: #cccccc;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: #bb86fc;
+    color: #000;
+    font-weight: 600;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #9b5de5;
+    transform: scale(1.05);
+}
+
+/* Section Styling */
+section {
+    padding: 70px 10%;
+}
+
+section h2 {
+    color: #bb86fc;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    border-left: 5px solid #bb86fc;
+    padding-left: 10px;
+}
+
+/* Skills */
+#skills ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#skills li {
+    background: #1a1a1a;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid #bb86fc;
+    transition: 0.3s;
+}
+
+#skills li:hover {
+    background: #bb86fc;
+    color: black;
+}
+
+/* Projects */
+.project {
+    background: #1a1a1a;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #bb86fc;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(187, 134, 252, 0.4);
+}
+
+/* Contact */
+#contact p {
+    margin: 10px 0;
+}
+
+/* Footer (Optional if you add later) */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    color: #888;
+}
